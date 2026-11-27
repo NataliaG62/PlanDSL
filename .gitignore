@@ -1,0 +1,14 @@
+# Generado por MPS
+source_gen/
+source_gen.caches/
+classes_gen/
+test_gen/
+test_gen.caches/
+
+# Configuracion local de cada persona
+.mps/workspace.xml
+.mps/shelf/
+
+# Sistema
+.DS_Store
+Thumbs.db
