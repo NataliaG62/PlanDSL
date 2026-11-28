@@ -52,11 +52,15 @@
       <concept id="1068580123136" name="jetbrains.mps.baseLanguage.structure.StatementList" flags="sn" stub="5293379017992965193" index="3clFbS">
         <child id="1068581517665" name="statement" index="3cqZAp" />
       </concept>
+      <concept id="1068580320020" name="jetbrains.mps.baseLanguage.structure.IntegerConstant" flags="nn" index="3cmrfG">
+        <property id="1068580320021" name="value" index="3cmrfH" />
+      </concept>
       <concept id="1068581242864" name="jetbrains.mps.baseLanguage.structure.LocalVariableDeclarationStatement" flags="nn" index="3cpWs8">
         <child id="1068581242865" name="localVariableDeclaration" index="3cpWs9" />
       </concept>
       <concept id="1068581242863" name="jetbrains.mps.baseLanguage.structure.LocalVariableDeclaration" flags="nr" index="3cpWsn" />
       <concept id="1081506762703" name="jetbrains.mps.baseLanguage.structure.GreaterThanExpression" flags="nn" index="3eOSWO" />
+      <concept id="1081506773034" name="jetbrains.mps.baseLanguage.structure.LessThanExpression" flags="nn" index="3eOVzh" />
       <concept id="1204053956946" name="jetbrains.mps.baseLanguage.structure.IMethodCall" flags="ngI" index="1ndlxa">
         <reference id="1068499141037" name="baseMethodDeclaration" index="37wK5l" />
         <child id="1068499141038" name="actualArgument" index="37wK5m" />
@@ -165,6 +169,10 @@
         <child id="1237721435807" name="elementType" index="HW$YZ" />
       </concept>
       <concept id="1160612413312" name="jetbrains.mps.baseLanguage.collections.structure.AddElementOperation" flags="nn" index="TSZUe" />
+      <concept id="1197932370469" name="jetbrains.mps.baseLanguage.collections.structure.MapElement" flags="nn" index="3EllGN">
+        <child id="1197932505799" name="map" index="3ElQJh" />
+        <child id="1197932525128" name="key" index="3ElVtu" />
+      </concept>
       <concept id="1172254888721" name="jetbrains.mps.baseLanguage.collections.structure.ContainsOperation" flags="nn" index="3JPx81" />
     </language>
   </registry>
@@ -708,6 +716,86 @@
                   <ref role="2Gs0qQ" node="4ucS4C3_Bar" resolve="m" />
                 </node>
               </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbJ" id="_xzqANk1KM" role="3cqZAp">
+        <node concept="3clFbS" id="_xzqANk1KO" role="3clFbx">
+          <node concept="2Gpval" id="_xzqANk2Jm" role="3cqZAp">
+            <node concept="2GrKxI" id="_xzqANk2Jo" role="2Gsz3X">
+              <property role="TrG5h" value="m" />
+            </node>
+            <node concept="2OqwBi" id="_xzqANk2TV" role="2GsD0m">
+              <node concept="1YBJjd" id="_xzqANk2JC" role="2Oq$k0">
+                <ref role="1YBMHb" node="4ucS4C3_wwf" resolve="plan" />
+              </node>
+              <node concept="3Tsc0h" id="_xzqANk3uG" role="2OqNvi">
+                <ref role="3TtcxE" to="ez6l:gIKs_feePS" resolve="materias" />
+              </node>
+            </node>
+            <node concept="3clFbS" id="_xzqANk2Js" role="2LFqv$">
+              <node concept="3clFbJ" id="_xzqANk3B$" role="3cqZAp">
+                <node concept="1Wc70l" id="_xzqANk6fH" role="3clFbw">
+                  <node concept="3eOSWO" id="_xzqANk5ZQ" role="3uHU7B">
+                    <node concept="2OqwBi" id="_xzqANk3MB" role="3uHU7B">
+                      <node concept="2GrUjf" id="_xzqANk3BH" role="2Oq$k0">
+                        <ref role="2Gs0qQ" node="_xzqANk2Jo" resolve="m" />
+                      </node>
+                      <node concept="3TrcHB" id="_xzqANk4GZ" role="2OqNvi">
+                        <ref role="3TsBF5" to="ez6l:gIKs_feeP8" resolve="semestreSugerido" />
+                      </node>
+                    </node>
+                    <node concept="3cmrfG" id="_xzqANk5ZT" role="3uHU7w">
+                      <property role="3cmrfH" value="0" />
+                    </node>
+                  </node>
+                  <node concept="3eOVzh" id="_xzqANka4x" role="3uHU7w">
+                    <node concept="2OqwBi" id="_xzqANk7Bv" role="3uHU7B">
+                      <node concept="2GrUjf" id="_xzqANk78U" role="2Oq$k0">
+                        <ref role="2Gs0qQ" node="_xzqANk2Jo" resolve="m" />
+                      </node>
+                      <node concept="3TrcHB" id="_xzqANk8Ni" role="2OqNvi">
+                        <ref role="3TsBF5" to="ez6l:gIKs_feeP8" resolve="semestreSugerido" />
+                      </node>
+                    </node>
+                    <node concept="3EllGN" id="_xzqANkpjP" role="3uHU7w">
+                      <node concept="2GrUjf" id="_xzqANkpGI" role="3ElVtu">
+                        <ref role="2Gs0qQ" node="_xzqANk2Jo" resolve="m" />
+                      </node>
+                      <node concept="2OqwBi" id="_xzqANkop9" role="3ElQJh">
+                        <node concept="1YBJjd" id="_xzqANknU8" role="2Oq$k0">
+                          <ref role="1YBMHb" node="4ucS4C3_wwf" resolve="plan" />
+                        </node>
+                        <node concept="3zqWPK" id="_xzqANkozV" role="2OqNvi">
+                          <ref role="37wK5l" to="aasx:gIKs_fhH4Y" resolve="calcularNiveles" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbS" id="_xzqANk3BA" role="3clFbx">
+                  <node concept="a7r0C" id="_xzqANklcW" role="3cqZAp">
+                    <node concept="Xl_RD" id="_xzqANkld5" role="a7wSD">
+                      <property role="Xl_RC" value="El semestre sugerido es menor que el minimo posible" />
+                    </node>
+                    <node concept="2GrUjf" id="_xzqANkleO" role="1urrMF">
+                      <ref role="2Gs0qQ" node="_xzqANk2Jo" resolve="m" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3y3z36" id="_xzqANk2yk" role="3clFbw">
+          <node concept="10Nm6u" id="_xzqANk2Ir" role="3uHU7w" />
+          <node concept="2OqwBi" id="_xzqANkmjL" role="3uHU7B">
+            <node concept="1YBJjd" id="_xzqANkmbp" role="2Oq$k0">
+              <ref role="1YBMHb" node="4ucS4C3_wwf" resolve="plan" />
+            </node>
+            <node concept="3zqWPK" id="_xzqANkn5v" role="2OqNvi">
+              <ref role="37wK5l" to="aasx:gIKs_fhH4Y" resolve="calcularNiveles" />
             </node>
           </node>
         </node>
