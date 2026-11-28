@@ -267,15 +267,15 @@
       </node>
     </node>
     <node concept="1b5yNN" id="1Y$s9smy0zi" role="1b5yMY">
-      <property role="1b5yNL" value="CB" />
+      <property role="1b5yNL" value="1" />
       <property role="TrG5h" value="CienciasBasicas" />
     </node>
     <node concept="1b5yNN" id="1Y$s9smy0zj" role="1b5yMY">
-      <property role="1b5yNL" value="FI" />
+      <property role="1b5yNL" value="2" />
       <property role="TrG5h" value="FormacionIngenieria" />
     </node>
     <node concept="1b5yNN" id="1Y$s9smy0zk" role="1b5yMY">
-      <property role="1b5yNL" value="SW" />
+      <property role="1b5yNL" value="3" />
       <property role="TrG5h" value="Software" />
     </node>
     <node concept="1b5yMo" id="1Y$s9smy0zl" role="1b5yML">
