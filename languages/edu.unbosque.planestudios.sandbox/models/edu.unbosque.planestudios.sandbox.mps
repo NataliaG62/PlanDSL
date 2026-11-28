@@ -24,9 +24,17 @@
       <concept id="301391295442120022" name="edu.unbosque.planestudios.structure.IReferenciaMateria" flags="ngI" index="1b5yMv">
         <reference id="301391295442120023" name="materia" index="1b5yMu" />
       </concept>
+      <concept id="301391295442120042" name="edu.unbosque.planestudios.structure.Estudiante" flags="ng" index="1b5yMz">
+        <property id="301391295442120044" name="semestreActual" index="1b5yM_" />
+        <child id="301391295442120045" name="aprobadas" index="1b5yM$" />
+      </concept>
+      <concept id="301391295442120038" name="edu.unbosque.planestudios.structure.MateriaAprobada" flags="ng" index="1b5yMJ">
+        <property id="301391295442120040" name="nota" index="1b5yMx" />
+      </concept>
       <concept id="301391295442120051" name="edu.unbosque.planestudios.structure.PlanDeEstudios" flags="ng" index="1b5yMU">
         <property id="301391295442120053" name="creditosMaxSemestre" index="1b5yMW" />
         <property id="301391295442120054" name="creditosGrado" index="1b5yMZ" />
+        <child id="301391295442120057" name="estudiantes" index="1b5yMK" />
         <child id="301391295442120056" name="materias" index="1b5yML" />
         <child id="301391295442120055" name="areas" index="1b5yMY" />
       </concept>
@@ -44,6 +52,14 @@
     <property role="TrG5h" value="Prueba" />
     <property role="1b5yMW" value="18" />
     <property role="1b5yMZ" value="160" />
+    <node concept="1b5yMz" id="gIKs_fpfTn" role="1b5yMK">
+      <property role="TrG5h" value="Ana" />
+      <property role="1b5yM_" value="2" />
+      <node concept="1b5yMJ" id="gIKs_fpfTo" role="1b5yM$">
+        <property role="1b5yMx" value="40" />
+        <ref role="1b5yMu" node="gIKs_feWZC" resolve="ProgramacionI" />
+      </node>
+    </node>
     <node concept="1b5yMo" id="gIKs_feX0i" role="1b5yML">
       <property role="1b5yNL" value="IS201" />
       <property role="TrG5h" value="ProgramacionII" />
@@ -77,6 +93,23 @@
       <node concept="1b5yNR" id="gIKs_feWZK" role="1b5yM3">
         <property role="1b5yNQ" value="4" />
         <property role="1b5yM9" value="gIKs_feeOI/horas" />
+      </node>
+    </node>
+    <node concept="1b5yMo" id="gIKs_flhZ8" role="1b5yML">
+      <property role="1b5yNL" value="IS301" />
+      <property role="TrG5h" value="ProgramacionIII" />
+      <property role="1b5yM1" value="3" />
+      <ref role="1b5yM5" node="gIKs_feWZ$" resolve="Ingenieria" />
+      <node concept="1b5yNR" id="gIKs_flhZc" role="1b5yM0">
+        <property role="1b5yNQ" value="3" />
+        <property role="1b5yM9" value="gIKs_feeOF/creditos" />
+      </node>
+      <node concept="1b5yNR" id="gIKs_flhZg" role="1b5yM3">
+        <property role="1b5yNQ" value="4" />
+        <property role="1b5yM9" value="gIKs_feeOI/horas" />
+      </node>
+      <node concept="1b5yMg" id="gIKs_flhZk" role="1b5yM2">
+        <ref role="1b5yMu" node="gIKs_feX0i" resolve="ProgramacionII" />
       </node>
     </node>
   </node>
