@@ -14,6 +14,10 @@
   </imports>
   <registry>
     <language id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test">
+      <concept id="1215507671101" name="jetbrains.mps.lang.test.structure.NodeErrorCheckOperation" flags="ng" index="1TM$A" />
+      <concept id="1215603922101" name="jetbrains.mps.lang.test.structure.NodeOperationsContainer" flags="ng" index="7CXmI">
+        <child id="1215604436604" name="nodeOperations" index="7EUXB" />
+      </concept>
       <concept id="1216913645126" name="jetbrains.mps.lang.test.structure.NodesTestCase" flags="lg" index="1lH9Xt">
         <property id="2616911529524314943" name="accessMode" index="3DII0k" />
         <child id="1217501822150" name="nodesToCheck" index="1SKRRt" />
@@ -39,14 +43,18 @@
       <concept id="1070475926800" name="jetbrains.mps.baseLanguage.structure.StringLiteral" flags="nn" index="Xl_RD">
         <property id="1070475926801" name="value" index="Xl_RC" />
       </concept>
+      <concept id="1070534058343" name="jetbrains.mps.baseLanguage.structure.NullLiteral" flags="nn" index="10Nm6u" />
       <concept id="1068580123132" name="jetbrains.mps.baseLanguage.structure.BaseMethodDeclaration" flags="ng" index="3clF44">
         <child id="1068580123133" name="returnType" index="3clF45" />
         <child id="1068580123135" name="body" index="3clF47" />
       </concept>
+      <concept id="1068580123152" name="jetbrains.mps.baseLanguage.structure.EqualsExpression" flags="nn" index="3clFbC" />
       <concept id="1068580123136" name="jetbrains.mps.baseLanguage.structure.StatementList" flags="sn" stub="5293379017992965193" index="3clFbS">
         <child id="1068581517665" name="statement" index="3cqZAp" />
       </concept>
-      <concept id="1068580123137" name="jetbrains.mps.baseLanguage.structure.BooleanConstant" flags="nn" index="3clFbT" />
+      <concept id="1068580123137" name="jetbrains.mps.baseLanguage.structure.BooleanConstant" flags="nn" index="3clFbT">
+        <property id="1068580123138" name="value" index="3clFbU" />
+      </concept>
       <concept id="1068580320020" name="jetbrains.mps.baseLanguage.structure.IntegerConstant" flags="nn" index="3cmrfG">
         <property id="1068580320021" name="value" index="3cmrfH" />
       </concept>
@@ -54,6 +62,10 @@
       <concept id="1204053956946" name="jetbrains.mps.baseLanguage.structure.IMethodCall" flags="ngI" index="1ndlxa">
         <reference id="1068499141037" name="baseMethodDeclaration" index="37wK5l" />
         <child id="1068499141038" name="actualArgument" index="37wK5m" />
+      </concept>
+      <concept id="1081773326031" name="jetbrains.mps.baseLanguage.structure.BinaryOperation" flags="nn" index="3uHJSO">
+        <child id="1081773367579" name="rightExpression" index="3uHU7w" />
+        <child id="1081773367580" name="leftExpression" index="3uHU7B" />
       </concept>
     </language>
     <language id="f61473f9-130f-42f6-b98d-6c438812c2f6" name="jetbrains.mps.baseLanguage.unitTest">
@@ -88,6 +100,10 @@
         <child id="301391295442120010" name="intensidad" index="1b5yM3" />
       </concept>
       <concept id="301391295442120025" name="edu.unbosque.planestudios.structure.Prerrequisito" flags="ng" index="1b5yMg" />
+      <concept id="301391295442120028" name="edu.unbosque.planestudios.structure.Correquisito" flags="ng" index="1b5yMl" />
+      <concept id="301391295442120031" name="edu.unbosque.planestudios.structure.RequisitoCreditos" flags="ng" index="1b5yMm">
+        <child id="301391295442120032" name="minimo" index="1b5yMD" />
+      </concept>
       <concept id="301391295442120017" name="edu.unbosque.planestudios.structure.MateriaObligatoria" flags="ng" index="1b5yMo" />
       <concept id="301391295442120022" name="edu.unbosque.planestudios.structure.IReferenciaMateria" flags="ngI" index="1b5yMv">
         <reference id="301391295442120023" name="materia" index="1b5yMu" />
@@ -625,6 +641,384 @@
                   </node>
                 </node>
                 <node concept="1uHKPH" id="1Y$s9smJju9" role="2OqNvi" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1lH9Xt" id="1Y$s9smJsF4">
+    <property role="3DII0k" value="2hh8MJdVwqX/command" />
+    <property role="TrG5h" value="PruebasCiclo" />
+    <node concept="1qefOq" id="1Y$s9smJsFm" role="1SKRRt">
+      <node concept="1b5yMU" id="1Y$s9smJsFh" role="1qenE9">
+        <property role="TrG5h" value="PlanCiclo" />
+        <property role="1b5yMW" value="17" />
+        <property role="1b5yMZ" value="149" />
+        <node concept="1b5yMo" id="1Y$s9smJsG2" role="1b5yML">
+          <property role="1b5yNL" value="402" />
+          <property role="TrG5h" value="MateriaB" />
+          <property role="1b5yM1" value="1" />
+          <ref role="1b5yM5" node="1Y$s9smJsFi" resolve="Ingenieria" />
+          <node concept="1b5yNR" id="1Y$s9smJsG6" role="1b5yM0">
+            <property role="1b5yNQ" value="3" />
+            <property role="1b5yM9" value="gIKs_feeOF/creditos" />
+          </node>
+          <node concept="1b5yNR" id="1Y$s9smJsGa" role="1b5yM3">
+            <property role="1b5yNQ" value="4" />
+            <property role="1b5yM9" value="gIKs_feeOI/horas" />
+          </node>
+          <node concept="1b5yMg" id="1Y$s9smJsGw" role="1b5yM2">
+            <ref role="1b5yMu" node="1Y$s9smJsFt" resolve="MateriaA" />
+          </node>
+        </node>
+        <node concept="1b5yNN" id="1Y$s9smJsFi" role="1b5yMY">
+          <property role="1b5yNL" value="1" />
+          <property role="TrG5h" value="Ingenieria" />
+        </node>
+        <node concept="1b5yMo" id="1Y$s9smJsFt" role="1b5yML">
+          <property role="1b5yNL" value="401" />
+          <property role="TrG5h" value="MateriaA" />
+          <property role="1b5yM1" value="1" />
+          <ref role="1b5yM5" node="1Y$s9smJsFi" resolve="Ingenieria" />
+          <node concept="1b5yNR" id="1Y$s9smJsFx" role="1b5yM0">
+            <property role="1b5yNQ" value="3" />
+            <property role="1b5yM9" value="gIKs_feeOF/creditos" />
+          </node>
+          <node concept="1b5yNR" id="1Y$s9smJsF_" role="1b5yM3">
+            <property role="1b5yNQ" value="4" />
+            <property role="1b5yM9" value="gIKs_feeOI/horas" />
+          </node>
+          <node concept="1b5yMg" id="1Y$s9smJsFS" role="1b5yM2">
+            <ref role="1b5yMu" node="1Y$s9smJsG2" resolve="MateriaB" />
+          </node>
+        </node>
+        <node concept="3xLA65" id="1Y$s9smJsGy" role="lGtFl">
+          <property role="TrG5h" value="plan" />
+        </node>
+        <node concept="7CXmI" id="1Y$s9smJsG_" role="lGtFl">
+          <node concept="1TM$A" id="1Y$s9smJsGA" role="7EUXB" />
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1Y$s9smJsGB" role="1SL9yI">
+      <property role="TrG5h" value="ciclo_detectado" />
+      <node concept="3cqZAl" id="1Y$s9smJsGC" role="3clF45" />
+      <node concept="3clFbS" id="1Y$s9smJsGD" role="3clF47">
+        <node concept="3vlDli" id="1Y$s9smJsGO" role="3cqZAp">
+          <node concept="3cmrfG" id="1Y$s9smJsGR" role="3tpDZB">
+            <property role="3cmrfH" value="3" />
+          </node>
+          <node concept="2OqwBi" id="1Y$s9smJv5V" role="3tpDZA">
+            <node concept="2OqwBi" id="1Y$s9smJsNh" role="2Oq$k0">
+              <node concept="3xONca" id="1Y$s9smJsGV" role="2Oq$k0">
+                <ref role="3xOPvv" node="1Y$s9smJsGy" resolve="plan" />
+              </node>
+              <node concept="3zqWPK" id="1Y$s9smJt9y" role="2OqNvi">
+                <ref role="37wK5l" to="aasx:gIKs_fgnXq" resolve="encontrarCiclo" />
+              </node>
+            </node>
+            <node concept="34oBXx" id="1Y$s9smJzL_" role="2OqNvi" />
+          </node>
+        </node>
+        <node concept="3vlDli" id="1Y$s9smJzQf" role="3cqZAp">
+          <node concept="Xl_RD" id="1Y$s9smJzYf" role="3tpDZB">
+            <property role="Xl_RC" value="CICLO: MateriaB-&gt;MateriaA-&gt;MateriaB" />
+          </node>
+          <node concept="2OqwBi" id="1Y$s9smJzSr" role="3tpDZA">
+            <node concept="3xONca" id="1Y$s9smJzRi" role="2Oq$k0">
+              <ref role="3xOPvv" node="1Y$s9smJsGy" resolve="plan" />
+            </node>
+            <node concept="3zqWPK" id="1Y$s9smJzX5" role="2OqNvi">
+              <ref role="37wK5l" to="aasx:gIKs_fgARX" resolve="resumenConsistencia" />
+            </node>
+          </node>
+        </node>
+        <node concept="3vlDli" id="1Y$s9smJF8T" role="3cqZAp">
+          <node concept="3clFbT" id="1Y$s9smJG6G" role="3tpDZB">
+            <property role="3clFbU" value="true" />
+          </node>
+          <node concept="3clFbC" id="1Y$s9smJG97" role="3tpDZA">
+            <node concept="2OqwBi" id="1Y$s9smJFjt" role="3uHU7B">
+              <node concept="3xONca" id="1Y$s9smJFa7" role="2Oq$k0">
+                <ref role="3xOPvv" node="1Y$s9smJsGy" resolve="plan" />
+              </node>
+              <node concept="3zqWPK" id="1Y$s9smJFJu" role="2OqNvi">
+                <ref role="37wK5l" to="aasx:gIKs_fhH4Y" resolve="calcularNiveles" />
+              </node>
+            </node>
+            <node concept="10Nm6u" id="1Y$s9smJG4j" role="3uHU7w" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1lH9Xt" id="1Y$s9smKyiV">
+    <property role="3DII0k" value="2hh8MJdVwqX/command" />
+    <property role="TrG5h" value="PruebasContradiccion" />
+    <node concept="1qefOq" id="1Y$s9smKyj1" role="1SKRRt">
+      <node concept="1b5yMU" id="1Y$s9smKyiW" role="1qenE9">
+        <property role="TrG5h" value="PlanContradiccion" />
+        <property role="1b5yMW" value="17" />
+        <property role="1b5yMZ" value="149" />
+        <node concept="1b5yNN" id="1Y$s9smKyiX" role="1b5yMY">
+          <property role="1b5yNL" value="1" />
+          <property role="TrG5h" value="Ingenieria" />
+        </node>
+        <node concept="1b5yMo" id="1Y$s9smKyj8" role="1b5yML">
+          <property role="1b5yNL" value="441" />
+          <property role="TrG5h" value="MateriaC" />
+          <property role="1b5yM1" value="1" />
+          <ref role="1b5yM5" node="1Y$s9smKyiX" resolve="Ingenieria" />
+          <node concept="1b5yNR" id="1Y$s9smKyjc" role="1b5yM0">
+            <property role="1b5yNQ" value="3" />
+            <property role="1b5yM9" value="gIKs_feeOF/creditos" />
+          </node>
+          <node concept="1b5yNR" id="1Y$s9smKyjg" role="1b5yM3">
+            <property role="1b5yNQ" value="4" />
+            <property role="1b5yM9" value="gIKs_feeOI/horas" />
+          </node>
+          <node concept="1b5yMg" id="1Y$s9smKyjA" role="1b5yM2">
+            <ref role="1b5yMu" node="1Y$s9smKyjK" resolve="MateriaD" />
+          </node>
+        </node>
+        <node concept="1b5yMo" id="1Y$s9smKyjK" role="1b5yML">
+          <property role="1b5yNL" value="412" />
+          <property role="TrG5h" value="MateriaD" />
+          <property role="1b5yM1" value="1" />
+          <ref role="1b5yM5" node="1Y$s9smKyiX" resolve="Ingenieria" />
+          <node concept="1b5yNR" id="1Y$s9smKyjO" role="1b5yM0">
+            <property role="1b5yNQ" value="3" />
+            <property role="1b5yM9" value="gIKs_feeOF/creditos" />
+          </node>
+          <node concept="1b5yNR" id="1Y$s9smKyjS" role="1b5yM3">
+            <property role="1b5yNQ" value="4" />
+            <property role="1b5yM9" value="gIKs_feeOI/horas" />
+          </node>
+          <node concept="1b5yMl" id="1Y$s9smKykf" role="1b5yM2">
+            <ref role="1b5yMu" node="1Y$s9smKyj8" resolve="MateriaC" />
+          </node>
+        </node>
+        <node concept="3xLA65" id="1Y$s9smKykg" role="lGtFl">
+          <property role="TrG5h" value="plan" />
+        </node>
+        <node concept="7CXmI" id="1Y$s9smKykh" role="lGtFl">
+          <node concept="1TM$A" id="1Y$s9smKyki" role="7EUXB" />
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1Y$s9smKykj" role="1SL9yI">
+      <property role="TrG5h" value="contradiccion_pre_co" />
+      <node concept="3cqZAl" id="1Y$s9smKykk" role="3clF45" />
+      <node concept="3clFbS" id="1Y$s9smKykl" role="3clF47">
+        <node concept="3vlDli" id="1Y$s9smKykQ" role="3cqZAp">
+          <node concept="3clFbT" id="1Y$s9smKzsM" role="3tpDZB">
+            <property role="3clFbU" value="true" />
+          </node>
+          <node concept="3clFbC" id="1Y$s9smKzbd" role="3tpDZA">
+            <node concept="10Nm6u" id="1Y$s9smKzrQ" role="3uHU7w" />
+            <node concept="2OqwBi" id="1Y$s9smKyrf" role="3uHU7B">
+              <node concept="3xONca" id="1Y$s9smKykT" role="2Oq$k0">
+                <ref role="3xOPvv" node="1Y$s9smKykg" resolve="plan" />
+              </node>
+              <node concept="3zqWPK" id="1Y$s9smKyM5" role="2OqNvi">
+                <ref role="37wK5l" to="aasx:gIKs_fhH4Y" resolve="calcularNiveles" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1lH9Xt" id="1Y$s9smKDwe">
+    <property role="3DII0k" value="2hh8MJdVwqX/command" />
+    <property role="TrG5h" value="PruebasCorrequisitos" />
+    <node concept="1qefOq" id="1Y$s9smKDwk" role="1SKRRt">
+      <node concept="1b5yMU" id="1Y$s9smKDwf" role="1qenE9">
+        <property role="TrG5h" value="PlanCorrequisitos" />
+        <property role="1b5yMW" value="17" />
+        <property role="1b5yMZ" value="149" />
+        <node concept="1b5yNN" id="1Y$s9smKDwg" role="1b5yMY">
+          <property role="1b5yNL" value="1" />
+          <property role="TrG5h" value="Ingenieria" />
+        </node>
+        <node concept="1b5yMo" id="1Y$s9smKDwr" role="1b5yML">
+          <property role="1b5yNL" value="421" />
+          <property role="TrG5h" value="MateriaE" />
+          <property role="1b5yM1" value="1" />
+          <ref role="1b5yM5" node="1Y$s9smKDwg" resolve="Ingenieria" />
+          <node concept="1b5yNR" id="1Y$s9smKDwv" role="1b5yM0">
+            <property role="1b5yNQ" value="3" />
+            <property role="1b5yM9" value="gIKs_feeOF/creditos" />
+          </node>
+          <node concept="1b5yNR" id="1Y$s9smKDwz" role="1b5yM3">
+            <property role="1b5yNQ" value="4" />
+            <property role="1b5yM9" value="gIKs_feeOI/horas" />
+          </node>
+          <node concept="1b5yMl" id="1Y$s9smKDxx" role="1b5yM2">
+            <ref role="1b5yMu" node="1Y$s9smKDx2" resolve="MateriaF" />
+          </node>
+        </node>
+        <node concept="1b5yMo" id="1Y$s9smKDx2" role="1b5yML">
+          <property role="1b5yNL" value="422" />
+          <property role="TrG5h" value="MateriaF" />
+          <property role="1b5yM1" value="1" />
+          <ref role="1b5yM5" node="1Y$s9smKDwg" resolve="Ingenieria" />
+          <node concept="1b5yNR" id="1Y$s9smKDx6" role="1b5yM0">
+            <property role="1b5yNQ" value="3" />
+            <property role="1b5yM9" value="gIKs_feeOF/creditos" />
+          </node>
+          <node concept="1b5yNR" id="1Y$s9smKDxa" role="1b5yM3">
+            <property role="1b5yNQ" value="4" />
+            <property role="1b5yM9" value="gIKs_feeOI/horas" />
+          </node>
+          <node concept="1b5yMl" id="1Y$s9smKDxw" role="1b5yM2">
+            <ref role="1b5yMu" node="1Y$s9smKDwr" resolve="MateriaE" />
+          </node>
+        </node>
+        <node concept="3xLA65" id="1Y$s9smKDzE" role="lGtFl">
+          <property role="TrG5h" value="plan" />
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1Y$s9smKDxy" role="1SL9yI">
+      <property role="TrG5h" value="correquisitos_mutuos_validos" />
+      <node concept="3cqZAl" id="1Y$s9smKDxz" role="3clF45" />
+      <node concept="3clFbS" id="1Y$s9smKDx$" role="3clF47">
+        <node concept="3vlDli" id="1Y$s9smKDzB" role="3cqZAp">
+          <node concept="3clFbT" id="1Y$s9smKEE0" role="3tpDZB" />
+          <node concept="3clFbC" id="1Y$s9smKEnC" role="3tpDZA">
+            <node concept="10Nm6u" id="1Y$s9smKE$j" role="3uHU7w" />
+            <node concept="2OqwBi" id="1Y$s9smKDE1" role="3uHU7B">
+              <node concept="3xONca" id="1Y$s9smKDzF" role="2Oq$k0">
+                <ref role="3xOPvv" node="1Y$s9smKDzE" resolve="plan" />
+              </node>
+              <node concept="3zqWPK" id="1Y$s9smKE0i" role="2OqNvi">
+                <ref role="37wK5l" to="aasx:gIKs_fhH4Y" resolve="calcularNiveles" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3vlDli" id="1Y$s9smKEGd" role="3cqZAp">
+          <node concept="3cmrfG" id="1Y$s9smKN8a" role="3tpDZB">
+            <property role="3cmrfH" value="1" />
+          </node>
+          <node concept="3EllGN" id="1Y$s9smKFsZ" role="3tpDZA">
+            <node concept="2OqwBi" id="1Y$s9smKHZj" role="3ElVtu">
+              <node concept="2OqwBi" id="1Y$s9smKFzp" role="2Oq$k0">
+                <node concept="3xONca" id="1Y$s9smKFvg" role="2Oq$k0">
+                  <ref role="3xOPvv" node="1Y$s9smKDzE" resolve="plan" />
+                </node>
+                <node concept="3Tsc0h" id="1Y$s9smKFBn" role="2OqNvi">
+                  <ref role="3TtcxE" to="ez6l:gIKs_feePS" resolve="materias" />
+                </node>
+              </node>
+              <node concept="1uHKPH" id="1Y$s9smKN3s" role="2OqNvi" />
+            </node>
+            <node concept="2OqwBi" id="1Y$s9smKEOt" role="3ElQJh">
+              <node concept="3xONca" id="1Y$s9smKEHd" role="2Oq$k0">
+                <ref role="3xOPvv" node="1Y$s9smKDzE" resolve="plan" />
+              </node>
+              <node concept="3zqWPK" id="1Y$s9smKFbC" role="2OqNvi">
+                <ref role="37wK5l" to="aasx:gIKs_fhH4Y" resolve="calcularNiveles" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3vlDli" id="1Y$s9smKNeH" role="3cqZAp">
+          <node concept="3cmrfG" id="1Y$s9smKTIU" role="3tpDZB">
+            <property role="3cmrfH" value="1" />
+          </node>
+          <node concept="3EllGN" id="1Y$s9smKNue" role="3tpDZA">
+            <node concept="2OqwBi" id="1Y$s9smKNP2" role="3ElVtu">
+              <node concept="2OqwBi" id="1Y$s9smKNCZ" role="2Oq$k0">
+                <node concept="3xONca" id="1Y$s9smKNyG" role="2Oq$k0">
+                  <ref role="3xOPvv" node="1Y$s9smKDzE" resolve="plan" />
+                </node>
+                <node concept="3Tsc0h" id="1Y$s9smKNJa" role="2OqNvi">
+                  <ref role="3TtcxE" to="ez6l:gIKs_feePS" resolve="materias" />
+                </node>
+              </node>
+              <node concept="1yVyf7" id="1Y$s9smKTys" role="2OqNvi" />
+            </node>
+            <node concept="2OqwBi" id="1Y$s9smKNld" role="3ElQJh">
+              <node concept="3xONca" id="1Y$s9smKNhU" role="2Oq$k0">
+                <ref role="3xOPvv" node="1Y$s9smKDzE" resolve="plan" />
+              </node>
+              <node concept="3zqWPK" id="1Y$s9smKNqi" role="2OqNvi">
+                <ref role="37wK5l" to="aasx:gIKs_fhH4Y" resolve="calcularNiveles" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1lH9Xt" id="1Y$s9smL0wS">
+    <property role="3DII0k" value="2hh8MJdVwqX/command" />
+    <property role="TrG5h" value="PruebasInalcanzable" />
+    <node concept="1qefOq" id="1Y$s9smL0wY" role="1SKRRt">
+      <node concept="1b5yMU" id="1Y$s9smL0wT" role="1qenE9">
+        <property role="TrG5h" value="PlanInalcanzable" />
+        <property role="1b5yMW" value="17" />
+        <property role="1b5yMZ" value="149" />
+        <node concept="1b5yNN" id="1Y$s9smL0wU" role="1b5yMY">
+          <property role="1b5yNL" value="1" />
+          <property role="TrG5h" value="Ingenieria" />
+        </node>
+        <node concept="1b5yMo" id="1Y$s9smL0x6" role="1b5yML">
+          <property role="1b5yNL" value="431" />
+          <property role="TrG5h" value="MateriaG" />
+          <property role="1b5yM1" value="1" />
+          <ref role="1b5yM5" node="1Y$s9smL0wU" resolve="Ingenieria" />
+          <node concept="1b5yNR" id="1Y$s9smL0xa" role="1b5yM0">
+            <property role="1b5yNQ" value="3" />
+            <property role="1b5yM9" value="gIKs_feeOF/creditos" />
+          </node>
+          <node concept="1b5yNR" id="1Y$s9smL0xe" role="1b5yM3">
+            <property role="1b5yNQ" value="4" />
+            <property role="1b5yM9" value="gIKs_feeOI/horas" />
+          </node>
+          <node concept="1b5yMm" id="1Y$s9smL$P0" role="1b5yM2">
+            <node concept="1b5yNR" id="1Y$s9smL$P1" role="1b5yMD">
+              <property role="1b5yNQ" value="200" />
+              <property role="1b5yM9" value="gIKs_feeOF/creditos" />
+            </node>
+          </node>
+          <node concept="7CXmI" id="1Y$s9smL_1w" role="lGtFl">
+            <node concept="1TM$A" id="1Y$s9smL_1x" role="7EUXB" />
+          </node>
+        </node>
+        <node concept="3xLA65" id="1Y$s9smL0x5" role="lGtFl">
+          <property role="TrG5h" value="plan" />
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1Y$s9smL1zr" role="1SL9yI">
+      <property role="TrG5h" value="requisito_inalcanzable" />
+      <node concept="3cqZAl" id="1Y$s9smL1zs" role="3clF45" />
+      <node concept="3clFbS" id="1Y$s9smL1zt" role="3clF47">
+        <node concept="3vlDli" id="1Y$s9smL1zM" role="3cqZAp">
+          <node concept="3clFbT" id="1Y$s9smLa4g" role="3tpDZB">
+            <property role="3clFbU" value="true" />
+          </node>
+          <node concept="2OqwBi" id="1Y$s9smL1Eb" role="3tpDZA">
+            <node concept="3xONca" id="1Y$s9smL1zP" role="2Oq$k0">
+              <ref role="3xOPvv" node="1Y$s9smL0x5" resolve="plan" />
+            </node>
+            <node concept="3zqWPK" id="1Y$s9smL20s" role="2OqNvi">
+              <ref role="37wK5l" to="aasx:gIKs_flknH" resolve="esInalcanzable" />
+              <node concept="2OqwBi" id="1Y$s9smL4Z3" role="37wK5m">
+                <node concept="2OqwBi" id="1Y$s9smL29_" role="2Oq$k0">
+                  <node concept="3xONca" id="1Y$s9smL25q" role="2Oq$k0">
+                    <ref role="3xOPvv" node="1Y$s9smL0x5" resolve="plan" />
+                  </node>
+                  <node concept="3Tsc0h" id="1Y$s9smL2bI" role="2OqNvi">
+                    <ref role="3TtcxE" to="ez6l:gIKs_feePS" resolve="materias" />
+                  </node>
+                </node>
+                <node concept="1uHKPH" id="1Y$s9smLa1n" role="2OqNvi" />
               </node>
             </node>
           </node>
