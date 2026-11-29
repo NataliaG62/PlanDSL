@@ -20,6 +20,9 @@
         <child id="301391295442120010" name="intensidad" index="1b5yM3" />
       </concept>
       <concept id="301391295442120025" name="edu.unbosque.planestudios.structure.Prerrequisito" flags="ng" index="1b5yMg" />
+      <concept id="301391295442120031" name="edu.unbosque.planestudios.structure.RequisitoCreditos" flags="ng" index="1b5yMm">
+        <child id="301391295442120032" name="minimo" index="1b5yMD" />
+      </concept>
       <concept id="301391295442120017" name="edu.unbosque.planestudios.structure.MateriaObligatoria" flags="ng" index="1b5yMo" />
       <concept id="301391295442120022" name="edu.unbosque.planestudios.structure.IReferenciaMateria" flags="ngI" index="1b5yMv">
         <reference id="301391295442120023" name="materia" index="1b5yMu" />
@@ -61,12 +64,12 @@
       </node>
     </node>
     <node concept="1b5yMo" id="gIKs_feX0i" role="1b5yML">
-      <property role="1b5yNL" value="IS201" />
+      <property role="1b5yNL" value="12994" />
       <property role="TrG5h" value="ProgramacionII" />
       <property role="1b5yM1" value="2" />
       <ref role="1b5yM5" node="gIKs_feWZ$" resolve="Ingenieria" />
       <node concept="1b5yNR" id="gIKs_feX0m" role="1b5yM0">
-        <property role="1b5yNQ" value="30" />
+        <property role="1b5yNQ" value="3" />
         <property role="1b5yM9" value="gIKs_feeOF/creditos" />
       </node>
       <node concept="1b5yNR" id="gIKs_feX0q" role="1b5yM3">
@@ -76,13 +79,19 @@
       <node concept="1b5yMg" id="gIKs_feX0u" role="1b5yM2">
         <ref role="1b5yMu" node="gIKs_feWZC" resolve="ProgramacionI" />
       </node>
+      <node concept="1b5yMm" id="e6rwEVNnnz" role="1b5yM2">
+        <node concept="1b5yNR" id="e6rwEVNnn_" role="1b5yMD">
+          <property role="1b5yNQ" value="30" />
+          <property role="1b5yM9" value="gIKs_feeOF/creditos" />
+        </node>
+      </node>
     </node>
     <node concept="1b5yNN" id="gIKs_feWZ$" role="1b5yMY">
-      <property role="1b5yNL" value="IN" />
+      <property role="1b5yNL" value="1" />
       <property role="TrG5h" value="Ingenieria" />
     </node>
     <node concept="1b5yMo" id="gIKs_feWZC" role="1b5yML">
-      <property role="1b5yNL" value="IS101" />
+      <property role="1b5yNL" value="12992" />
       <property role="TrG5h" value="ProgramacionI" />
       <property role="1b5yM1" value="1" />
       <ref role="1b5yM5" node="gIKs_feWZ$" resolve="Ingenieria" />
@@ -96,7 +105,7 @@
       </node>
     </node>
     <node concept="1b5yMo" id="gIKs_flhZ8" role="1b5yML">
-      <property role="1b5yNL" value="IS301" />
+      <property role="1b5yNL" value="12995" />
       <property role="TrG5h" value="ProgramacionIII" />
       <property role="1b5yM1" value="3" />
       <ref role="1b5yM5" node="gIKs_feWZ$" resolve="Ingenieria" />
