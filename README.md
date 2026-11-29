@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35559374/README.md)
 # PlanDSL
 
 Lenguaje de dominio específico para describir planes de estudio universitarios: materias, créditos, prerrequisitos, correquisitos y estudiantes. Incluye un razonador que detecta ciclos y requisitos imposibles, infiere el semestre mínimo de cada materia y deduce qué materias puede inscribir un estudiante.
@@ -126,5 +125,3 @@ El archivo `.gitignore` excluye el código generado, es decir `source_gen`, `cla
 ## Estado del proyecto
 
 Terminado: structure, editor, constraints, typesystem, razonador, generación a JSON, modelos V1 a V3 e I1 a I6, y las 20 pruebas automatizadas.
-
-Pendiente: video de sustentación de 12 a 15 minutos.
