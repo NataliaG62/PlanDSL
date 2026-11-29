@@ -294,7 +294,7 @@
             </node>
             <node concept="lc7rE" id="1Y$s9smMsm$" role="3cqZAp">
               <node concept="la8eA" id="1Y$s9smMsn3" role="lcghm">
-                <property role="lacIc" value="{&quot;codigo&quot;: &quot;}" />
+                <property role="lacIc" value="{&quot;codigo&quot;: &quot;" />
               </node>
               <node concept="l9hG8" id="1Y$s9smMsqM" role="lcghm">
                 <node concept="2OqwBi" id="1Y$s9smMszt" role="lb14g">
